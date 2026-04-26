@@ -1,0 +1,4 @@
+[2026-04-12 22:50:52] TRIGGERED | NABIL | ▲ ABOVE | Target: Rs.500.00 | Actual: Rs.529.50
+[2026-04-13 14:25:52] TRIGGERED | NLG | ▼ BELOW | Target: Rs.631.00 | Actual: Rs.630.90
+[2026-04-13 14:31:01] TRIGGERED | NLG | ▼ BELOW | Target: Rs.630.00 | Actual: Rs.630.00
+[2026-04-13 14:46:37] TRIGGERED | NABIL | ▼ BELOW | Target: Rs.540.00 | Actual: Rs.529.60

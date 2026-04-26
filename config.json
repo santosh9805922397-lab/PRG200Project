@@ -1,0 +1,10 @@
+{
+    "discord_webhook": "https://discord.com/api/webhooks/1492870056034697278/1KNKoQFQ8GmlS0n0O8GfyGEow3ygp-7La0JXIK1TB7e-k_40gZ64fjCo6n6WDdnEGDTT",
+    "gmail_sender": "s.ojha.5828@westcliff.edu",
+    "gmail_app_password": "rjiznkiqwzpkmfae",
+    "gmail_recipient": "ojhasaugat81@gmail.com",
+    "check_interval_sec": 1800,
+    "auto_check": true,
+    "supabase_url": "https://ylwqmdkbwcdyxhsgzcch.supabase.co",
+    "supabase_key": "sb_secret_Uxh4q3DEqseRCiNhtbzDuw_TT3w6OU5"
+}
